@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: CAF0F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #90E0EF;
+}
+
+.container {
+    background-color: #48CAE4;
+    padding: 5vh;
+    border-radius: 0vh;
+    border-radius: 5vh;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 80vh;
+    max-height: 80vh;
+}
+
+form {
+    margin: 0.5vh
+}
+
+form select,
+input {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 1vh;
+}
+
+form input {
+    border: 5px solid #023E8A;
+    padding: 1vh font-size: 2.5vh;
+    height: 5vh;
+    padding-left: 1vh;
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.select-container img {
+    max-width: 4vh;
+    margin-left: 1vh;
+}
+
+.select-container {
+    display: flex;
+    align-items: center;
+    width: 14vh;
+    border: 5px solid #023E8A;
+    border-radius: 10vh;
+    background-color: white;
+}
+
+.select-container select {
+    border: none;
+    width: 100%;
+    background-color: transparent;
+    font-size: 2vh;
+    padding: 0.5vh;
+}
+
+.fa-solid {
+    font-size: 3vh;
+    color: #000000;
+    margin-top: 4vh;
+}
+
+.msg {
+    text-align: center;
+    font-size: 3vh;
+    margin-top: 3vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+button {
+    width: 100%;
+    background-color: #023E8A;
+    color: white;
+    border: none;
+    border-radius: 1vh;
+    padding: 1vh;
+    font-size: 2vh;
+    cursor: pointer;
+    margin-top: 3vh;
+}
+
+h1 {
+    margin-top: 0vh;
+    text-align: center;
+    padding-bottom: 2vh;
+    font-size: 5vh;
+    color: #03045E;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#to,
+#fromm,
+#amountt {
+    font-size: 2.5 vh;
+    text-align: center;
+}
